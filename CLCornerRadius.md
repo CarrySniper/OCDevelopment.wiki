@@ -1,4 +1,4 @@
->离屏渲染on-screen-rendering了，通过模拟器->debug->Color Off-screen Rendered（黄色的小圆角没有显示了，说明这个不是离屏渲染了）
+>离屏渲染Off-Screen Rendering了，通过模拟器->debug->Color Off-screen Rendered（黄色的小圆角没有显示了，说明这个不是离屏渲染了）
 
 ```
 @interface UIView (CLCornerRadius)
