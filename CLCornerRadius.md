@@ -1,4 +1,5 @@
->离屏渲染Off-Screen Rendering了，通过模拟器->debug->Color Off-screen Rendered（黄色的小圆角没有显示了，说明这个不是离屏渲染了）
+>小Tips：如何知道有没有离屏渲染Off-Screen Rendering？
+Do：通过模拟器->debug->Color Off-screen Rendered，查看UI有没有黄色色块，有就说明是离屏渲染。
 
 ```
 @interface UIView (CLCornerRadius)
